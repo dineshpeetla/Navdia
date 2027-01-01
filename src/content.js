@@ -60,7 +60,7 @@ export const emails = ['dineshpeetla17@gmail.com', 'raghavendranaidu9701@gmail.c
 
 // Social links: paste your full profile URLs. WhatsApp format: https://wa.me/91XXXXXXXXXX
 export const socials = {
-  instagram: 'https://www.instagram.com/criclamb?bqrl=OGpvNDBxNDF6cTlw',
+  instagram: 'https://www.instagram.com/navdia_tech?avpt=ajE5a3JqbnlyODhw',
   whatsapp: 'https://wa.me/919030657735',
   facebook: 'https://www.facebook.com/share/1AKcMLtBaV/',
 };
